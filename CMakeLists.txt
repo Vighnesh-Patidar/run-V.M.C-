@@ -8,7 +8,7 @@ project(RISC-V_VM CXX)
 
 set(CMAKE_BUILD_TYPE Debug)
 
-add_executable(riscv_vm src/main.cpp src/cpu.cpp src/memory.cpp src/decoder.cpp)
+add_executable(riscv_vm src/main.cpp)
 
 target_include_directories(riscv_vm PRIVATE include/)
 
